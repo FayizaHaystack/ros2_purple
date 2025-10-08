@@ -1,0 +1,19 @@
+Disinfect text:
+
+This room will begin to Disinfect in 30 seconds. The UV light emitted will cause badly harm. Please, leave the room immediately. 30. 29. 28. 27. 26. 25. 24. 23. 22. 21. 20. 19. 18. 17. 16. 15. 14. 13. 12. 11. 10. 9. 8. 7. 6. 5. 4. 3. 2. 1.
+
+Person Detected text:
+
+Person Detected! This is a unsafe situation. Disinfectant will be stopped until the room is restored to a safe situation.
+
+Idle text:
+
+Idle mode
+
+Follow text:
+
+Follow mode
+
+Power up text:
+
+
